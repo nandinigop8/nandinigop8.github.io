@@ -1,195 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Pulse Oximeter Simulation | Nandini Gopalakrishnan</title>
-
+    <meta name="description" content="">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../style.css">
 </head>
-
 <body>
-
-<header class="navbar">
-
-    <a href="../index.html" class="logo">ENGINEERING PORTFOLIO</a>
-
-    <nav>
-        <a href="../index.html">Home</a>
-        <a href="#overview">Overview</a>
-        <a href="#pipeline">Signal Pipeline</a>
-    </nav>
-
+<header class="site-header">
+    <div class="wrap">
+        <a class="site-name" href="../index.html">Nandini Gopalakrishnan</a>
+        <nav class="site-nav">
+            <a href="../index.html#projects">Projects</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#contact">Contact</a>
+        </nav>
+    </div>
 </header>
-
-
 <main>
-
-    <!-- HERO -->
-    <section class="project-hero">
-
-        <p class="eyebrow">
-            ENGINEERING PROJECT · COMPUTING FOR ENGINEERS
-        </p>
-
-        <h1>
-            Pulse Oximeter<br>Simulation
-        </h1>
-
-        <p class="project-subtitle">
-            Arduino-Based Vital Signs Monitor
-        </p>
-
-        <div class="project-meta-row">
-            <span class="meta-pill">Team Project</span>
-            <span class="meta-pill">Duke University</span>
-        </div>
-
-        <img
-            class="project-hero-image"
-            src="../images/pulse-oximeter-circuit.jpg"
-            alt="Arduino breadboard circuit with LEDs and photodiode for the pulse oximeter build"
-        >
-
+<section class="proj-band">
+<div class="wrap">
+    <div class="crumb"><a href="../index.html#projects">&larr; All projects</a></div>
+    <section class="project-head">
+        <p class="proj-kind"><span class="chip eng">Engineering project</span></p>
+        <h1>Pulse Oximeter Simulation</h1>
+        <p class="subtitle">An Arduino-based pulse oximeter that reads LED signals and reports heart rate and blood oxygen saturation.</p>
+        <dl class="facts"><div><dt>Course</dt><dd>EGR 105, Computing for Engineers</dd></div><div><dt>Term</dt><dd>Fall 2025</dd></div><div><dt>Type</dt><dd>Team project</dd></div></dl>
     </section>
-
-
-    <!-- OVERVIEW -->
-    <section id="overview" class="project-section">
-
-        <div class="section-label">
-            OVERVIEW
-        </div>
-
-        <div class="project-two-column">
-
-            <div>
-                <h2>
-                    Building a pulse oximeter from an LED sensor and code.
-                </h2>
-            </div>
-
-            <div>
-                <p>
-                    For my Computing for Engineers class, my team and I
-                    built a working pulse oximeter simulation using an
-                    Arduino and a set of LEDs, rather than a purpose-built
-                    medical sensor. The focus of the project was the
-                    electrical circuit and the software behind it: reading
-                    raw light-absorption data, processing that signal, and
-                    turning it into two usable vitals — heart rate (BPM)
-                    and blood oxygen saturation (SpO2).
-                </p>
-
-                <p>
-                    This project is what led me to design the
-                    <a href="pulse-oximeter.html" style="color: var(--dark-pink); font-weight: 700;">pulse oximeter housing</a>
-                    in my CAD work — after getting the electronics working,
-                    I wanted to design a compact, ergonomic enclosure for
-                    it.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- SIGNAL PIPELINE -->
-    <section id="pipeline" class="project-section">
-
-        <div class="section-label">
-            SIGNAL PIPELINE
-        </div>
-
-        <div class="diagram-block">
-            <img
-                src="../images/pulse-ox-arduino-diagram.svg"
-                alt="Signal chain diagram: LED sensor into Arduino signal processing into BPM and SpO2 output"
-                style="width: 100%; display: block;"
-            >
-        </div>
-
-        <div class="feature-grid">
-
-            <div>
-                <h3>Data Acquisition</h3>
-                <p>
-                    LEDs shine through the fingertip and a photodiode
-                    reads the changing light absorption as blood volume
-                    fluctuates with each heartbeat.
-                </p>
-            </div>
-
-            <div>
-                <h3>Signal Processing</h3>
-                <p>
-                    Arduino code filters and processes the raw readings to
-                    isolate the pulsing (AC) component from the steady
-                    (DC) baseline.
-                </p>
-            </div>
-
-            <div>
-                <h3>Vitals Output</h3>
-                <p>
-                    The processed signal is converted into a live BPM
-                    reading and an SpO2 percentage, calculated from the
-                    ratio of the two LED wavelengths.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- SKILLS -->
-    <section class="project-section">
-
-        <div class="section-label">
-            SKILLS USED
-        </div>
-
-        <div class="skill-list">
-            <span>Arduino</span>
-            <span>C++ / Embedded Code</span>
-            <span>Circuit Design</span>
-            <span>Signal Processing</span>
-            <span>LED Sensing</span>
-            <span>Data Visualization</span>
-        </div>
-
-    </section>
-
-
-    <!-- CROSS LINK -->
-    <section class="project-section">
-
-        <div class="cross-link">
-            Curious about the enclosure I designed for this build? Check
-            out the <a href="pulse-oximeter.html">Pulse Oximeter Housing</a>
-            in my CAD projects.
-        </div>
-
-    </section>
-
-
-    <!-- BACK LINK -->
-    <section class="project-back">
-        <a href="../index.html">
-            ← Back to portfolio
-        </a>
-    </section>
-
+</div>
+</section>
+<div class="wrap">
+    <div class="hero-figure"><img src="../images/pulse-oximeter-circuit.jpg" alt="Arduino breadboard circuit with LEDs for the pulse oximeter simulation"></div>
+    <section class="row"><h2>Overview</h2><div class="body"><p>For our final project in Computing for Engineers, my team built a pulse oximeter simulation using an Arduino and LEDs. The project focused on the electrical circuit and the code behind it: collecting data from the sensor, processing it, and outputting a heart rate (BPM) and a blood oxygen saturation (SpO2) value.</p><p>I worked on integrating the infrared and red LEDs and the other hardware components, and wrote C++ code for the heart rate and SpO2 calculations as part of the team.</p></div></section><section class="row"><h2>How it works</h2><div class="body"><div class="parts"><div><h3>Gather data</h3><p>The Arduino reads the sensor signal while the infrared and red LEDs are on.</p></div><div><h3>Process the signal</h3><p>Code in C++ processes the raw readings.</p></div><div><h3>Output vitals</h3><p>The processed data is used to calculate and display BPM and SpO2.</p></div></div></div></section><section class="row"><h2>Skills</h2><div class="body"><p>Arduino, C++, circuit design, LED sensing, data processing.</p></div></section>
+    <div class="related">This build is what got me interested in designing a housing for the device. See the <a href="pulse-oximeter.html">Pulse Oximeter Housing</a> in my CAD projects.</div>
+    <a class="next-project" href="idc-robot.html"><span class="next-label">Next project</span><span class="next-title">Autonomous Robot Control and Communication &rarr;</span></a>
+    <div class="page-end"><a href="../index.html#projects">&larr; Back to all projects</a></div>
+</div>
 </main>
-
-
-<footer>
-    © 2026 Nandini Gopalakrishnan
+<footer class="site-footer">
+    <div class="wrap">&copy; 2026 Nandini Gopalakrishnan</div>
 </footer>
-
 </body>
 </html>

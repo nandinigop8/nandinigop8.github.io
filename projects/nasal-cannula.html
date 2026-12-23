@@ -1,388 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Nasal Cannula Dislodgement Detector | Nandini Gopalakrishnan</title>
-
+    <meta name="description" content="">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../style.css">
 </head>
-
 <body>
-
-<header class="navbar">
-
-    <a href="../index.html" class="logo">ENGINEERING PORTFOLIO</a>
-
-    <nav>
-        <a href="../index.html">Home</a>
-        <a href="#overview">Overview</a>
-        <a href="#testing">Testing</a>
-        <a href="#gallery">Gallery</a>
-    </nav>
-
+<header class="site-header">
+    <div class="wrap">
+        <a class="site-name" href="../index.html">Nandini Gopalakrishnan</a>
+        <nav class="site-nav">
+            <a href="../index.html#projects">Projects</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#contact">Contact</a>
+        </nav>
+    </div>
 </header>
-
-
 <main>
-
-    <!-- HERO -->
-    <section class="project-hero">
-
-        <p class="eyebrow">
-            ENGINEERING PROJECT · INTRO TO ENGINEERING (EGR 101)
-        </p>
-
-        <h1>
-            Nasal Cannula<br>Dislodgement Detector
-        </h1>
-
-        <p class="project-subtitle">
-            Detecting Nasal Cannula Dislodgement in Low-Resource Settings
-        </p>
-
-        <div class="project-meta-row">
-            <span class="meta-pill">Team Project</span>
-            <span class="meta-pill">Pratt School of Engineering, Duke University</span>
-            <span class="meta-pill">Client: Mulago National Referral Hospital, Uganda</span>
-        </div>
-
-        <img
-            class="project-hero-image"
-            src="../images/nasal-cannula-system.png"
-            alt="Full prototype attached to an infant manikin, showing the mold attachment, alarm box, and circuitry"
-        >
-
+<section class="proj-band">
+<div class="wrap">
+    <div class="crumb"><a href="../index.html#projects">&larr; All projects</a></div>
+    <section class="project-head">
+        <p class="proj-kind"><span class="chip eng">Engineering project</span></p>
+        <h1>Nasal Cannula Dislodgement Detector</h1>
+        <p class="subtitle">A low-cost alert system for neonatal oxygen therapy in low-resource hospitals.</p>
+        <dl class="facts"><div><dt>Course</dt><dd>EGR 101, Engineering Design and Communication</dd></div><div><dt>Term</dt><dd>Fall 2025</dd></div><div><dt>Type</dt><dd>Team project</dd></div><div><dt>Client</dt><dd>Mulago National Referral Hospital, Uganda</dd></div></dl>
     </section>
-
-
-    <!-- OVERVIEW -->
-    <section id="overview" class="project-section">
-
-        <div class="section-label">
-            MOTIVATION &amp; OVERVIEW
-        </div>
-
-        <div class="project-two-column">
-
-            <div>
-                <h2>
-                    An early-warning system for a problem nurses can't
-                    watch for constantly.
-                </h2>
-            </div>
-
-            <div>
-                <p>
-                    A nasal cannula delivers supplemental oxygen through a
-                    flexible tube with two prongs that rest in the
-                    nostrils. Infants in respiratory distress rely on this
-                    for continuous oxygen support, but the tube can easily
-                    become dislodged as babies move.
-                </p>
-
-                <p>
-                    At Mulago National Referral Hospital in Kampala,
-                    Uganda, nurse-to-baby ratios can reach 1:35, which
-                    makes constant manual checking for dislodgement
-                    impractical. Undetected dislodgement can interrupt
-                    oxygen delivery and lead to serious harm. Our team
-                    designed a system that alerts nurses the moment a
-                    cannula comes loose, so monitoring no longer depends
-                    on someone watching every infant at once.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- SOLUTION -->
-    <section class="project-section">
-
-        <div class="section-label">
-            SOLUTION
-        </div>
-
-        <div class="project-two-column">
-
-            <div>
-                <h2>
-                    Three components working together.
-                </h2>
-                <p>
-                    A self-securing silicone mold fits over the cannula
-                    prongs with an embedded thermistor that monitors skin
-                    temperature. If readings stay below a calibrated
-                    threshold for ten consecutive counts, the alarm
-                    activates. A 3D-printed alarm box houses the circuitry,
-                    battery, and alarm, and can be opened easily to swap
-                    the battery.
-                </p>
-                <p>
-                    We also added an LCD screen that displays the live
-                    thermistor reading and prints a clear "DISLODGED!"
-                    message the moment the alarm triggers, alongside
-                    three status LEDs: green while powered, yellow while
-                    calibrating, and red when the alarm sounds.
-                </p>
-            </div>
-
-            <div class="project-gallery gallery-pair" style="margin-top: 0;">
-
-                <figure>
-                    <img
-                        src="../images/nasal-cannula-mold.jpg"
-                        alt="Close-up of the silicone mold with embedded thermistor fitted over the cannula tubing"
-                    >
-                    <figcaption>Silicone mold with embedded thermistor, fitted over the cannula tubing</figcaption>
-                </figure>
-
-                <figure>
-                    <img
-                        src="../images/nasal-cannula-lcd.jpeg"
-                        alt="Breadboard circuit with LCD screen reading the thermistor value and a DISLODGED alert"
-                    >
-                    <figcaption>LCD screen displaying a live thermistor reading and dislodgement alert</figcaption>
-                </figure>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- COMPONENT BREAKDOWN -->
-    <section class="project-section">
-
-        <div class="section-label">
-            COMPONENT BREAKDOWN
-        </div>
-
-        <div class="feature-grid">
-
-            <div>
-                <h3>Mold Attachment</h3>
-                <p>
-                    Silicone mold with embedded thermistor, fitted
-                    over the cannula prongs.
-                </p>
-            </div>
-
-            <div>
-                <h3>Alarm Box</h3>
-                <p>
-                    3D-printed enclosure housing circuitry, battery,
-                    and alarm.
-                </p>
-            </div>
-
-            <div>
-                <h3>Circuitry &amp; Display</h3>
-                <p>
-                    Threshold-based alarm logic with a calibration
-                    button, an LCD readout, and three status LEDs.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- SKILLS -->
-    <section class="project-section">
-
-        <div class="section-label">
-            SKILLS USED
-        </div>
-
-        <div class="skill-list">
-            <span>Circuit Design</span>
-            <span>Thermistor Sensing</span>
-            <span>3D Printing</span>
-            <span>Silicone Molding</span>
-            <span>CAD (Enclosure)</span>
-            <span>Prototyping &amp; Testing</span>
-            <span>Human-Centered Design</span>
-        </div>
-
-    </section>
-
-
-    <!-- TESTING -->
-    <section id="testing" class="project-section">
-
-        <div class="section-label">
-            DESIGN CRITERIA &amp; TESTING
-        </div>
-
-        <div class="testing-table-wrap">
-            <table class="testing-table">
-                <thead>
-                    <tr>
-                        <th>Objective</th>
-                        <th>Target</th>
-                        <th>Test</th>
-                        <th>Result</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Easy to Integrate</td>
-                        <td>No training required; under 5 minutes to set up</td>
-                        <td>Timed mold attachment across 10 users, 10 trials each</td>
-                        <td><span class="status-pass">PASS</span> — avg. 21.86s attach, 5.61s remove (27.47s total)</td>
-                    </tr>
-                    <tr>
-                        <td>Rapidity of Alert</td>
-                        <td>Alerts within 1–3 minutes</td>
-                        <td>Time from dislodgement to alarm activation</td>
-                        <td><span class="status-pass">PASS</span> — avg. 17.29s across 20 trials</td>
-                    </tr>
-                    <tr>
-                        <td>Accuracy</td>
-                        <td>95% accurate</td>
-                        <td>True/false positive and negative tracking across hold times</td>
-                        <td><span class="status-pass">PASS</span> — all true positives (60 trials) and true negatives (10 trials)</td>
-                    </tr>
-                    <tr>
-                        <td>Safety</td>
-                        <td>Skin-friendly, no electrical threats</td>
-                        <td>Heat, connection, and voltage check against IEC 60601</td>
-                        <td><span class="status-tbd">TBD</span> — needs professional testing for full IEC 60601 compliance</td>
-                    </tr>
-                    <tr>
-                        <td>Reusability</td>
-                        <td>~1000 uses</td>
-                        <td>Disassemble, clean, and inspect for wear</td>
-                        <td><span class="status-pass">PASS</span> — no wear after 50 cycles; unaffected by hand sanitizer</td>
-                    </tr>
-                    <tr>
-                        <td>Portable</td>
-                        <td>Under 3kg, shoe-box size</td>
-                        <td>Weigh and measure the device</td>
-                        <td><span class="status-pass">PASS</span> — under 3kg and smaller than a shoe box</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-
-    </section>
-
-
-    <!-- GALLERY -->
-    <section id="gallery" class="project-section">
-
-        <div class="section-label">
-            GALLERY
-        </div>
-
-        <div class="project-gallery">
-
-            <figure>
-                <img
-                    src="../images/nasal-cannula-system.png"
-                    alt="Full prototype on infant manikin with mold attachment, alarm box, and circuitry labeled"
-                >
-                <figcaption>Final prototype — mold attachment (A), alarm box (B), and circuitry (C)</figcaption>
-            </figure>
-
-            <figure>
-                <img
-                    src="../images/nasal-cannula-cad-box.png"
-                    alt="CAD model of the 3D-printed alarm box enclosure"
-                >
-                <figcaption>CAD model of the alarm box enclosure</figcaption>
-            </figure>
-
-            <figure>
-                <img
-                    src="../images/nasal-cannula-circuitry.png"
-                    alt="Assembled circuitry with battery and status LEDs inside the alarm box"
-                >
-                <figcaption>Circuitry, battery, and status LEDs inside the box</figcaption>
-            </figure>
-
-        </div>
-
-    </section>
-
-
-    <!-- CONCLUSION -->
-    <section class="project-section">
-
-        <div class="section-label">
-            CONCLUSION &amp; FUTURE WORK
-        </div>
-
-        <div class="project-two-column">
-            <div>
-                <p>
-                    The final device reliably alerts nurses when an
-                    infant's nasal cannula becomes dislodged, using a
-                    thin, flexible silicone mold with an embedded
-                    thermistor to monitor temperature at the nose.
-                </p>
-            </div>
-            <div>
-                <p>
-                    Since presenting at the Pratt Design Expo, we've
-                    already added the LCD readout shown above. Next, we'd
-                    like to further tune the alarm's frequency and pitch
-                    for a hospital setting, and pursue formal IEC 60601
-                    safety testing.
-                </p>
-            </div>
-        </div>
-
-        <div class="cross-link">
-            This was a team project built with Yasin Arafat, Rita Dray,
-            and Felix Wang, advised by Dr. Aaron Kyle, Dr. Elizabeth
-            Bucholz, and Dr. Ann Saterbak.
-        </div>
-
-    </section>
-
-
-    <!-- TEAM -->
-    <section class="project-section">
-
-        <div class="section-label">
-            THE TEAM
-        </div>
-
-        <figure style="margin-top: 30px;">
-            <img
-                src="../images/nasal-cannula-team.jpg"
-                alt="The team presenting the nasal cannula dislodgement detector at the Pratt Design Expo"
-                style="width: 100%; border-radius: 18px; border: 1px solid #DCE6FF; display: block;"
-            >
-            <figcaption style="font-size: 13px; color: var(--navy); margin-top: 10px;">
-                Rita Dray, Nandini Gopalakrishnan, Yasin Arafat, and Felix Wang at the Pratt Design Expo
-            </figcaption>
-        </figure>
-
-    </section>
-
-
-    <!-- BACK LINK -->
-    <section class="project-back">
-        <a href="../index.html">
-            ← Back to portfolio
-        </a>
-    </section>
-
+</div>
+</section>
+<div class="wrap">
+    <div class="hero-figure"><img src="../images/nasal-cannula-system.png" alt="Full prototype attached to an infant manikin, showing the mold attachment, alarm box, and circuitry"></div>
+    <section class="row"><h2>Background</h2><div class="body"><p>A nasal cannula delivers supplemental oxygen through a flexible tube with two prongs that rest in the nostrils. Infants in respiratory distress rely on it for continuous oxygen support, but the tube can come loose as babies move.</p><p>At Mulago National Referral Hospital in Kampala, Uganda, nurse-to-baby ratios can reach 1:35, so constantly checking each cannula by hand is not realistic. Our team designed a device that alerts nurses when a cannula has become dislodged.</p></div></section><section class="row"><h2>Design</h2><div class="body"><p>A self-securing silicone mold fits over the cannula prongs and holds a thermistor that monitors skin temperature. If the readings stay below a calibrated threshold for ten consecutive counts, the alarm activates. A 3D-printed alarm box holds the circuitry, battery, and alarm, and opens easily so the battery can be replaced.</p><p>The circuit also includes an LCD screen that shows the live thermistor reading and prints &ldquo;DISLODGED!&rdquo; when the alarm triggers, along with three status LEDs: green when powered, yellow while calibrating, and red when the alarm sounds.</p><div style="height:20px"></div><div class="gallery"><figure><img src="../images/nasal-cannula-mold.jpg" alt="Close-up of the silicone mold with embedded thermistor fitted over the cannula tubing" loading="lazy"><figcaption>Silicone mold with embedded thermistor</figcaption></figure><figure><img src="../images/nasal-cannula-lcd.jpeg" alt="Breadboard circuit with LCD screen showing the thermistor reading and a dislodged alert" loading="lazy"><figcaption>LCD showing the thermistor reading and alert</figcaption></figure></div></div></section><section class="row"><h2>Components</h2><div class="body"><div class="parts"><div><h3>Mold attachment</h3><p>Silicone mold with an embedded thermistor, fitted over the cannula prongs.</p></div><div><h3>Alarm box</h3><p>3D-printed enclosure that houses the circuitry, battery, and alarm.</p></div><div><h3>Circuitry and display</h3><p>Threshold-based alarm logic with a calibration button, an LCD readout, and three status LEDs.</p></div></div></div></section><section class="row"><h2>Skills</h2><div class="body"><p>Circuit design, thermistor sensing, 3D printing, silicone molding, CAD (enclosure), prototyping and testing.</p></div></section><section class="row"><h2>Testing</h2><div class="body"><div class="table-wrap"><table>
+ <thead><tr><th>Objective</th><th>Target</th><th>Test</th><th>Result</th></tr></thead>
+ <tbody>
+ <tr><td>Easy to integrate</td><td>No training; under 5 minutes to set up</td><td>Timed mold attachment, 10 users, 10 trials each</td><td><span class="pass">Pass</span> &ndash; average 21.86 s to attach, 5.61 s to remove (27.47 s total)</td></tr>
+ <tr><td>Rapidity of alert</td><td>Alert within 1&ndash;3 minutes</td><td>Time from dislodgement to alarm</td><td><span class="pass">Pass</span> &ndash; average 17.29 s over 20 trials</td></tr>
+ <tr><td>Accuracy</td><td>95% accurate</td><td>True/false positives and negatives across hold times</td><td><span class="pass">Pass</span> &ndash; all 60 positive trials and 10 negative trials correct</td></tr>
+ <tr><td>Safety</td><td>Skin-friendly, no electrical hazards</td><td>Heat, connection, and voltage check against IEC 60601</td><td><span class="tbd">TBD</span> &ndash; needs professional testing for full IEC 60601 compliance</td></tr>
+ <tr><td>Reusability</td><td>About 1000 uses</td><td>Disassemble, clean, inspect for wear</td><td><span class="pass">Pass</span> &ndash; no wear after 50 cycles; unaffected by hand sanitizer</td></tr>
+ <tr><td>Portability</td><td>Under 3 kg, shoe-box size</td><td>Weigh and measure the device</td><td><span class="pass">Pass</span> &ndash; under 3 kg and smaller than a shoe box</td></tr>
+ </tbody></table></div></div></section><section class="row"><h2>Gallery</h2><div class="body"><div class="gallery"><figure><img src="../images/nasal-cannula-cad-box.png" alt="CAD model of the 3D-printed alarm box enclosure" loading="lazy"><figcaption>CAD model of the alarm box</figcaption></figure><figure><img src="../images/nasal-cannula-circuitry.png" alt="Assembled circuitry with battery and status LEDs inside the alarm box" loading="lazy"><figcaption>Circuitry, battery, and status LEDs</figcaption></figure></div></div></section><section class="row"><h2>Next steps</h2><div class="body"><p>Future work includes tuning the alarm&rsquo;s frequency and pitch for a hospital setting and pursuing formal IEC 60601 safety testing.</p></div></section><section class="row"><h2>Team</h2><div class="body"><p>Built with Yasin Arafat, Rita Dray, and Felix Wang. Advised by Dr. Aaron Kyle, Dr. Elizabeth Bucholz, and Dr. Ann Saterbak.</p><div style="height:16px"></div><figure><img src="../images/nasal-cannula-team.jpg" alt="The nasal cannula project team standing together" loading="lazy"><figcaption>Rita Dray, Nandini Gopalakrishnan, Yasin Arafat, and Felix Wang</figcaption></figure></div></section>
+    
+    <a class="next-project" href="pulse-oximeter-arduino.html"><span class="next-label">Next project</span><span class="next-title">Pulse Oximeter Simulation &rarr;</span></a>
+    <div class="page-end"><a href="../index.html#projects">&larr; Back to all projects</a></div>
+</div>
 </main>
-
-
-<footer>
-    © 2026 Nandini Gopalakrishnan
+<footer class="site-footer">
+    <div class="wrap">&copy; 2026 Nandini Gopalakrishnan</div>
 </footer>
-
 </body>
 </html>
