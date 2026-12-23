@@ -1,398 +1,144 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Nandini Gopalakrishnan | Engineering Portfolio</title>
-
+    <meta name="description" content="Biomedical engineering student at Duke interested in medical device design.">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-
-
 <body>
-
-<!-- NAVIGATION -->
-<header class="navbar">
-
-    <a href="#" class="logo">ENGINEERING PORTFOLIO</a>
-
-    <nav>
-        <a href="#work">Projects</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-    </nav>
-
+<header class="site-header">
+    <div class="wrap">
+        <a class="site-name" href="index.html">Nandini Gopalakrishnan</a>
+        <nav class="site-nav">
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </div>
 </header>
-
-
 <main>
-
-    <!-- HERO -->
-    <section class="hero">
-
-        <p class="eyebrow">
-            BIOMEDICAL ENGINEERING · DUKE UNIVERSITY
-        </p>
-
-        <h1>
-            Nandini<br>
-            Gopalakrishnan
-        </h1>
-
-        <h2 class="portfolio-title">
-            Engineering Portfolio
-        </h2>
-
-        <p class="hero-text">
-            I'm a biomedical engineering student interested in medical
-            device design. I also enjoy exploring the mechanical side of
-            that work through CAD.
-        </p>
-
-        <div class="buttons">
-            <a class="button primary" href="#work">
-                View Projects
-            </a>
+<section class="hero-band">
+<div class="wrap hero-grid">
+    <div class="hero-copy">
+        <p class="hero-kicker">Biomedical Engineering &middot; Duke University</p>
+        <h1>Nandini Gopalakrishnan</h1>
+        <p class="lead">I&rsquo;m a biomedical engineering student interested in medical device design. I also enjoy exploring the mechanical side of that work through CAD.</p>
+        <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn btn-ghost" href="mailto:ng254@duke.edu">Email</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/nandinigopalakrishnan1/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
-
-    </section>
-
-
-    <!-- PROJECTS -->
-    <section id="work" class="work-section">
-
-        <div class="work-header">
-            <div>
-                <div class="section-label">
-                    SELECTED WORK
-                </div>
-            </div>
-
-            <div class="tab-list" role="tablist">
-                <button
-                    class="tab-button active"
-                    role="tab"
-                    aria-selected="true"
-                    data-tab="engineering"
-                >
-                    Engineering Projects
-                </button>
-                <button
-                    class="tab-button"
-                    role="tab"
-                    aria-selected="false"
-                    data-tab="cad"
-                >
-                    CAD Projects
-                </button>
-            </div>
-        </div>
-
-
-        <!-- ENGINEERING PROJECTS TAB -->
-        <div class="tab-panel active" data-panel="engineering">
-
-            <p class="tab-intro">
-                Full builds from coursework and research work — circuits,
-                code, mechanical design, and data analysis brought
-                together into working systems and results.
-            </p>
-
-            <div class="project-grid">
-
-                <!-- NASAL CANNULA DEVICE -->
-                <a class="project-card" href="projects/nasal-cannula.html">
-
-                    <div class="card-image">
-                        <img
-                            src="images/nasal-cannula-system.png"
-                            alt="Nasal cannula dislodgement detection prototype on infant manikin"
-                        >
-                    </div>
-
-                    <div class="card-body">
-                        <p class="card-tag">INTRO TO ENGINEERING · TEAM PROJECT</p>
-                        <h3>Nasal Cannula Dislodgement Detector</h3>
-                        <p>
-                            A wearable alert system that tells nurses in
-                            low-resource neonatal wards when an infant's
-                            oxygen cannula has slipped out of place.
-                        </p>
-                        <span class="card-link">View Project →</span>
-                    </div>
-
-                </a>
-
-                <!-- PULSE OXIMETER (ARDUINO) -->
-                <a class="project-card" href="projects/pulse-oximeter-arduino.html">
-
-                    <div class="card-image">
-                        <img
-                            src="images/pulse-oximeter-circuit.jpg"
-                            alt="Arduino pulse oximeter circuit"
-                        >
-                    </div>
-
-                    <div class="card-body">
-                        <p class="card-tag">COMPUTING FOR ENGINEERS · TEAM PROJECT</p>
-                        <h3>Pulse Oximeter Simulation</h3>
-                        <p>
-                            An Arduino-based pulse oximeter built from an
-                            LED sensor and custom signal-processing code
-                            that outputs live BPM and SpO2 readings.
-                        </p>
-                        <span class="card-link">View Project →</span>
-                    </div>
-
-                </a>
-
-                <!-- IDC ROBOT -->
-                <a class="project-card" href="projects/idc-robot.html">
-
-                    <div class="card-image">
-                        <img
-                            src="images/idc-robot-cornelius.jpg"
-                            alt="Cornelius, the ECE 110 Integrated Design Challenge robot"
-                        >
-                    </div>
-
-                    <div class="card-body">
-                        <p class="card-tag">ECE 110L · TEAM PROJECT</p>
-                        <h3>Autonomous Robot Control &amp; Communication</h3>
-                        <p>
-                            An Arduino robot that line-follows, senses
-                            objects, and wirelessly coordinates with four
-                            other robots to choose a safe route.
-                        </p>
-                        <span class="card-link">View Project →</span>
-                    </div>
-
-                </a>
-
-                <!-- ENDOMETRIAL RESEARCH -->
-                <a class="project-card" href="projects/endometrial-research.html">
-
-                    <div class="card-image">
-                        <img
-                            src="images/bmes-poster.jpg"
-                            alt="Research poster presentation at BMES 2026"
-                        >
-                    </div>
-
-                    <div class="card-body">
-                        <p class="card-tag">DUKE HICKEY LAB · RESEARCH</p>
-                        <h3>Endometrial Receptivity Research</h3>
-                        <p>
-                            Single-cell analysis of gene regulatory
-                            networks in recurrent implantation failure,
-                            presented at the 2026 BMES Annual Meeting.
-                        </p>
-                        <span class="card-link">View Project →</span>
-                    </div>
-
-                </a>
-
-            </div>
-
-        </div>
-
-
-        <!-- CAD PROJECTS TAB -->
-        <div class="tab-panel" data-panel="cad">
-
-            <p class="tab-intro">
-                Independent CAD studies I take on outside of class,
-                usually sparked by something I built or noticed
-                elsewhere — including the two designs below.
-            </p>
-
-            <div class="project-grid">
-
-                <!-- MICROPIPETTE -->
-                <a class="project-card" href="projects/micropipette.html">
-
-                    <div class="card-image">
-                        <img
-                            src="images/micropipette2.png"
-                            alt="Micropipette CAD model"
-                        >
-                    </div>
-
-                    <div class="card-body">
-                        <p class="card-tag tag-cad">LABORATORY INSTRUMENT</p>
-                        <h3>Micropipette</h3>
-                        <p>
-                            A multi-component micropipette with a sliding
-                            plunger, threaded collar, and tip-ejection
-                            mechanism.
-                        </p>
-                        <span class="card-link">View Project →</span>
-                    </div>
-
-                </a>
-
-                <!-- PULSE OXIMETER HOUSING -->
-                <a class="project-card" href="projects/pulse-oximeter.html">
-
-                    <div class="card-image">
-                        <img
-                            src="images/pulseox-open.png"
-                            alt="Pulse oximeter CAD model"
-                        >
-                    </div>
-
-                    <div class="card-body">
-                        <p class="card-tag tag-cad">MEDICAL DEVICE DESIGN</p>
-                        <h3>Pulse Oximeter Housing</h3>
-                        <p>
-                            A compact fingertip housing modeled after my
-                            Arduino pulse oximeter build, with a
-                            functional hinged assembly.
-                        </p>
-                        <span class="card-link">View Project →</span>
-                    </div>
-
-                </a>
-
-                <!-- SYRINGE -->
-                <a class="project-card" href="projects/syringe.html">
-
-                    <div class="card-image">
-                        <img
-                            src="images/syringe-front.png"
-                            alt="Syringe CAD model"
-                        >
-                    </div>
-
-                    <div class="card-body">
-                        <p class="card-tag tag-cad">MEDICAL DEVICE CAD STUDY</p>
-                        <h3>Syringe</h3>
-                        <p>
-                            A syringe assembly modeled to build proficiency
-                            with parametric CAD and precision geometry.
-                        </p>
-                        <span class="card-link">View Project →</span>
-                    </div>
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ABOUT -->
-    <section id="about" class="about-section">
-
-        <div class="section-label">
-            ABOUT ME
-        </div>
-
-
-        <div class="about-content">
-
-            <h2>
-                Turning coursework into
-                working medical devices.
-            </h2>
-
-
-            <p>
-                I'm a Biomedical Engineering student at Duke University
-                interested in designing practical solutions to healthcare
-                challenges. My coursework projects combine circuits, code,
-                and mechanical design into working devices, while my CAD
-                work is where I explore the mechanical side further on my
-                own.
-            </p>
-
-            <p>
-                I have experience with CAD, rapid prototyping, embedded
-                electronics, 3D printing, and iterative design.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- CONTACT -->
-    <section id="contact" class="contact-section">
-
-        <div class="section-label">
-            CONTACT
-        </div>
-
-        <h2>
-            Let's connect<span class="pink-period">.</span>
-        </h2>
-
-
-        <div class="contact-links">
-
-            <a href="mailto:ng254@duke.edu">
-                Email
-            </a>
-
-            <a
-                href="https://www.linkedin.com/in/nandinigopalakrishnan1/"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                LinkedIn
-            </a>
-
-            <!-- Replace # with your GitHub profile URL -->
-            <a
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                GitHub
-            </a>
-
-        </div>
-
-    </section>
-
+    </div>
+    <div class="mosaic" aria-hidden="true">
+        <img class="m1" src="images/idc-robot-cornelius.jpg" alt="">
+        <img class="m2" src="images/pulse-oximeter-circuit.jpg" alt="">
+        <img class="m3 white" src="images/pulseox-open.png" alt="">
+    </div>
+</div>
+<div class="wrap"><ul class="hero-skills"><li>CAD</li><li>Rapid prototyping</li><li>Embedded electronics</li><li>3D printing</li><li>Iterative design</li></ul></div>
+</section>
+
+<section class="section-block tint" id="projects">
+<div class="wrap">
+    <h2>Projects</h2>
+    <div class="tab-list" role="tablist">
+        <button class="tab-button active" role="tab" aria-selected="true" data-tab="engineering">Engineering projects</button>
+        <button class="tab-button" role="tab" aria-selected="false" data-tab="cad">CAD projects</button>
+    </div>
+
+    <div class="tab-panel active" data-panel="engineering">
+        <p class="tab-note">Coursework and research projects.</p>
+        <div class="project-grid"><a class="project-card" href="projects/nasal-cannula.html">
+    <div class="card-image"><img class="fit" src="images/nasal-cannula-system.png" alt="Nasal cannula dislodgement detector prototype on an infant manikin" loading="lazy"></div>
+    <p class="card-meta"><span class="chip eng">Engineering</span> EGR 101 &middot; 2025</p>
+    <h3>Nasal Cannula Dislodgement Detector</h3>
+    <p class="desc">A thermistor-based alert device that tells nurses when a neonatal oxygen cannula comes loose, designed for a hospital in Uganda.</p>
+</a><a class="project-card" href="projects/pulse-oximeter-arduino.html">
+    <div class="card-image"><img src="images/pulse-oximeter-circuit.jpg" alt="Arduino pulse oximeter circuit" loading="lazy"></div>
+    <p class="card-meta"><span class="chip eng">Engineering</span> EGR 105 &middot; 2025</p>
+    <h3>Pulse Oximeter Simulation</h3>
+    <p class="desc">An Arduino and LED circuit with code that calculates heart rate and blood oxygen saturation.</p>
+</a><a class="project-card" href="projects/idc-robot.html">
+    <div class="card-image"><img style="object-position:50% 40%" src="images/idc-robot-cornelius.jpg" alt="Cornelius, the ECE 110L robot" loading="lazy"></div>
+    <p class="card-meta"><span class="chip eng">Engineering</span> ECE 110L &middot; 2026</p>
+    <h3>Autonomous Robot Control and Communication</h3>
+    <p class="desc">An Arduino robot that follows a line, senses its surroundings, and coordinates with four other robots over XBee.</p>
+</a><a class="project-card" href="projects/endometrial-research.html">
+    <div class="card-image"><img style="object-position:50% 45%" src="images/bmes-poster.jpg" alt="Research poster presentation at BMES 2026" loading="lazy"></div>
+    <p class="card-meta"><span class="chip res">Research</span> Hickey Lab &middot; 2026</p>
+    <h3>Endometrial Receptivity Research</h3>
+    <p class="desc">Computational analysis of single-cell RNA-seq data on recurrent implantation failure, presented at BMES 2026.</p>
+</a></div>
+    </div>
+
+    <div class="tab-panel" data-panel="cad">
+        <p class="tab-note">Independent projects done outside of coursework.</p>
+        <div class="project-grid"><a class="project-card" href="projects/micropipette.html">
+    <div class="card-image"><img class="fit" src="images/micropipette2.png" alt="Micropipette CAD model" loading="lazy"></div>
+    <p class="card-meta"><span class="chip cad">CAD</span> Fusion 360</p>
+    <h3>Micropipette</h3>
+    <p class="desc">A multi-part micropipette with a sliding plunger, threaded collar, and tip ejector.</p>
+</a><a class="project-card" href="projects/pulse-oximeter.html">
+    <div class="card-image"><img class="fit" src="images/pulseox-open.png" alt="Pulse oximeter housing CAD model" loading="lazy"></div>
+    <p class="card-meta"><span class="chip cad">CAD</span> Fusion 360</p>
+    <h3>Pulse Oximeter Housing</h3>
+    <p class="desc">A hinged fingertip housing for a pulse oximeter, inspired by the Arduino build.</p>
+</a><a class="project-card" href="projects/syringe.html">
+    <div class="card-image"><img class="fit" src="images/syringe-front.png" alt="Syringe CAD model" loading="lazy"></div>
+    <p class="card-meta"><span class="chip cad">CAD</span> Fusion 360</p>
+    <h3>Syringe</h3>
+    <p class="desc">A syringe assembly with a hollow barrel and sliding plunger.</p>
+</a></div>
+    </div>
+</div>
+</section>
+
+<section class="section-block" id="about">
+<div class="wrap about-flex">
+    <img class="portrait" src="images/nandini.jpg" alt="Nandini Gopalakrishnan" loading="lazy">
+    <div>
+        <h2>About</h2>
+        <p>I&rsquo;m a Biomedical Engineering student at Duke University interested in designing practical solutions to healthcare challenges. My coursework projects combine circuits, code, and mechanical design into working devices, while my CAD work is where I explore the mechanical side further on my own.</p>
+        <p>I have experience with CAD, rapid prototyping, embedded electronics, 3D printing, and iterative design.</p>
+    </div>
+</div>
+</section>
+
+<section class="section-block band" id="contact">
+<div class="wrap about-grid">
+    <h2>Contact</h2>
+    <ul class="contact-list">
+        <li><a href="mailto:ng254@duke.edu">ng254@duke.edu</a></li>
+        <li><a href="https://www.linkedin.com/in/nandinigopalakrishnan1/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/nandinigop8" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+    </ul>
+</div>
+</section>
 </main>
-
-
-<!-- FOOTER -->
-<footer>
-    © 2026 Nandini Gopalakrishnan
-</footer>
-
 
 <script>
     const tabButtons = document.querySelectorAll(".tab-button");
     const tabPanels = document.querySelectorAll(".tab-panel");
-
     tabButtons.forEach((button) => {
         button.addEventListener("click", () => {
             const target = button.getAttribute("data-tab");
-
             tabButtons.forEach((b) => {
                 b.classList.remove("active");
                 b.setAttribute("aria-selected", "false");
             });
             button.classList.add("active");
             button.setAttribute("aria-selected", "true");
-
             tabPanels.forEach((panel) => {
-                panel.classList.toggle(
-                    "active",
-                    panel.getAttribute("data-panel") === target
-                );
+                panel.classList.toggle("active", panel.getAttribute("data-panel") === target);
             });
         });
     });
 </script>
-
+<footer class="site-footer">
+    <div class="wrap">&copy; 2026 Nandini Gopalakrishnan</div>
+</footer>
 </body>
-
 </html>
